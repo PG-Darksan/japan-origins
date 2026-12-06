@@ -279,7 +279,7 @@
     if (list.length === 0) {
       grid.innerHTML = `
         <div class="empty-state">
-          <p style="font-weight:700; margin-bottom:8px;">条件に一致する項目が見つかりませんでした。</p>
+          <p style="font-weight:700; margin-bottom:8px;">条件に合う項目が無い</p>
           <p style="font-size:0.86rem; color:var(--ink-muted); margin-bottom:16px;">検索キーワードや絞り込み条件をリセットしてみてください。</p>
           <button type="button" class="btn btn-secondary btn-sm" id="catalog-reset-btn">条件をすべてリセット</button>
         </div>
@@ -352,10 +352,10 @@
     if (!ORIGIN_MAP[id]) return;
     if (state.bookmarks.has(id)) {
       state.bookmarks.delete(id);
-      showToast(`「${ORIGIN_MAP[id].name}」をお気に入りから解除しました`);
+      showToast(`「${ORIGIN_MAP[id].name}」をお気に入りから解除した`);
     } else {
       state.bookmarks.add(id);
-      showToast(`「${ORIGIN_MAP[id].name}」をお気に入りに保存しました`);
+      showToast(`「${ORIGIN_MAP[id].name}」をお気に入りに保存した`);
     }
     saveBookmarks();
     renderCatalog();
@@ -556,10 +556,10 @@
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard
             .writeText(text)
-            .then(() => showToast("豆知識をクリップボードにコピーしました"))
-            .catch(() => showToast("コピーに失敗しました"));
+            .then(() => showToast("豆知識をクリップボードにコピーした"))
+            .catch(() => showToast("コピーできなかった"));
         } else {
-          showToast("この環境では自動コピーに対応していません");
+          showToast("この環境では自動コピーに非対応");
         }
       });
     }
@@ -759,7 +759,7 @@
       const regionCount = ORIGINS.filter((o) => o.region === regionName).length;
       listEl.innerHTML = `
         <div style="padding:18px 14px; border-radius:10px; background:var(--bg); border:1px dashed var(--border-strong);">
-          <p style="font-weight:700; margin-bottom:6px;">${escapeHtml(state.selectedPref)}は今回の主要${ORIGINS.length}選には直接収録されていません。</p>
+          <p style="font-weight:700; margin-bottom:6px;">${escapeHtml(state.selectedPref)}は主要${ORIGINS.length}選に未収録</p>
           <p style="font-size:0.84rem; color:var(--ink-secondary); margin-bottom:14px;">
             日本各地には郷土食や伝統工芸など数多くの発祥文化が根付いています。周辺の「${escapeHtml(regionName)}エリア（${regionCount}件）」もぜひご覧ください。
           </p>
@@ -1110,7 +1110,7 @@
     }).slice(0, 14);
 
     if (matches.length === 0) {
-      container.innerHTML = `<p style="padding:18px; text-align:center; color:var(--ink-muted); font-size:0.88rem;">該当する項目がありません。</p>`;
+      container.innerHTML = `<p style="padding:18px; text-align:center; color:var(--ink-muted); font-size:0.88rem;">該当する項目が無い</p>`;
       return;
     }
 
