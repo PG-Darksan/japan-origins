@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>日本発祥大百科（Japan Origins Atlas）— 世界を変えた日本生まれの発明・文化・食62選</title>
+  <meta
+    name="description"
+    content="QRコード・青色LED・リチウムイオン電池・絵文字・インスタントラーメン・点字ブロック・ローソク足チャート・折り紙まで、世界へ広がった「日本発祥」の名作62選を時代年表・47都道府県マップ・ファクトチェック・検定クイズで巡るWeb大百科。"
+  />
+  <meta name="theme-color" content="#c4362c" />
+  <link rel="canonical" href="https://pg-darksan.github.io/japan-origins/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="日本発祥大百科（Japan Origins Atlas）— 世界を変えた日本発祥62選" />
+  <meta
+    property="og:description"
+    content="テクノロジー・デジタル・食文化・日用品・伝統文化・スポーツ・ビジネス仕組みまで、日本発祥のルーツを完全網羅。"
+  />
+  <meta property="og:url" content="https://pg-darksan.github.io/japan-origins/" />
+  <meta property="og:image" content="https://pg-darksan.github.io/japan-origins/assets/hero-exhibition.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">本文へスキップ</a>
+
+  <!-- ======================================================================
+       SITE HEADER
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img class="brand-mark" src="./favicon.svg" width="34" height="34" alt="" />
+        <span class="brand-text">
+          <span class="brand-title">日本発祥大百科</span>
+          <span class="brand-sub">Japan Origins Atlas</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="主要セクション">
+        <a class="nav-link" href="#catalog">完全図鑑</a>
+        <a class="nav-link" href="#timeline">時代年表</a>
+        <a class="nav-link" href="#prefectures">発祥マップ</a>
+        <a class="nav-link" href="#factcheck">ファクトチェック</a>
+        <a class="nav-link" href="#quiz">検定クイズ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-counter" href="#visitor-counter" title="来客数カウンターへ移動">
+          <span class="header-counter-dot" aria-hidden="true"></span>
+          <span class="header-counter-label">来客数</span>
+          <span class="header-counter-value" id="header-visitor-count">---</span>
+        </a>
+        <button type="button" class="icon-btn" id="search-open-btn" aria-label="サイト内検索を開く">
+          <span>検索</span>
+          <span class="kbd-hint">⌘K</span>
+        </button>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="カラーテーマを切替" aria-pressed="false">
+          <span id="theme-label">ダーク</span>
+        </button>
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          メニュー
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <div class="mobile-nav-list">
+        <a class="nav-link" href="#catalog">01. 完全図鑑</a>
+        <a class="nav-link" href="#timeline">02. 時代年表</a>
+        <a class="nav-link" href="#prefectures">03. 47都道府県マップ</a>
+        <a class="nav-link" href="#factcheck">04. ファクトチェック</a>
+        <a class="nav-link" href="#quiz">05. 検定クイズ</a>
+        <a class="nav-link" href="#visitor-counter">来客数カウンター</a>
+        <button type="button" class="nav-link" id="mobile-search-btn" style="grid-column:1 / -1; cursor:pointer;">サイト内横断検索を開く</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         HERO SHOWCASE
+         ==================================================================== -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <p class="hero-kicker">CURATED ARCHIVE OF JAPANESE INGENUITY &amp; CULTURE</p>
+            <h1 class="hero-title">
+              世界を変えた<span class="accent-underline">「日本発祥」</span>を、<br />
+              時代と地図で旅する大百科。
+            </h1>
+            <p class="hero-lead">
+              QRコードや青色LED、点字ブロック、ローソク足チャートから、インスタントラーメン、絵文字、折り紙、金継ぎまで。
+              普段当たり前のように世界中で使われている名作・発明の「誕生秘話」と「意外なルーツ」を、歴史的ファクトに基づいて体系的にまとめました。
+            </p>
+
+            <div class="hero-cta-row">
+              <a class="btn btn-primary" href="#catalog">62選の完全図鑑を見る</a>
+              <a class="btn btn-secondary" href="#prefectures">47都道府県マップで探す</a>
+              <a class="btn btn-ghost" href="#quiz">検定クイズに挑戦</a>
+            </div>
+
+            <div class="kpi-strip" aria-label="アーカイブ概要指標">
+              <div class="kpi-item">
+                <div class="kpi-value" id="kpi-total-origins">62選</div>
+                <div class="kpi-label">厳選収録アーカイブ</div>
+                <div class="kpi-sub">誕生秘話・豆知識つき</div>
+              </div>
+              <div class="kpi-item">
+                <div class="kpi-value" id="kpi-cat-count">7分野</div>
+                <div class="kpi-label">網羅ジャンル</div>
+                <div class="kpi-sub">技術・食・文化ほか</div>
+              </div>
+              <div class="kpi-item">
+                <div class="kpi-value" id="kpi-pref-count">18都道府県</div>
+                <div class="kpi-label">主な発祥地</div>
+                <div class="kpi-sub">北海道から沖縄まで</div>
+              </div>
+              <div class="kpi-item">
+                <div class="kpi-value" id="kpi-surprise-count">19選</div>
+                <div class="kpi-label">意外な日本発祥</div>
+                <div class="kpi-sub">驚きのルーツ★★★</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-showcase">
+            <figure class="hero-art-frame" style="margin:0;">
+              <img
+                src="./assets/hero-exhibition.jpg"
+                width="1200"
+                height="896"
+                alt="新幹線、折り鶴、ラーメン、青色LED、ウォークマン、茶筅など日本発祥の名作を描いた展示ポスター風イラスト"
+              />
+              <figcaption class="hero-art-caption">
+                <span>特別展示アーカイブ · 平安〜令和 1,000年の系譜</span>
+                <span class="mono" style="font-weight:700;">JAPAN ORIGINS</span>
+              </figcaption>
+            </figure>
+
+            <div class="spotlight-card" aria-label="今日のランダム発祥ピックアップ">
+              <div class="spotlight-top">
+                <span class="spotlight-label">PICKUP · ランダム発見</span>
+                <span class="cat-badge cat-tech" id="spotlight-cat">技術・科学</span>
+              </div>
+              <div class="spotlight-title-row">
+                <h2 class="spotlight-name" id="spotlight-name">QRコード</h2>
+                <span class="spotlight-meta" id="spotlight-meta">1994年 · 愛知県</span>
+              </div>
+              <p class="spotlight-desc" id="spotlight-desc"></p>
+              <div class="spotlight-actions">
+                <button type="button" class="btn btn-secondary btn-sm" id="spotlight-shuffle-btn">別の発祥を引く ↻</button>
+                <button type="button" class="btn btn-primary btn-sm" id="spotlight-open-btn">誕生秘話を読む →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 01: INTERACTIVE CATALOG
+         ==================================================================== -->
+    <section class="page-section" id="catalog">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-num">SECTION 01 · COMPLETE CATALOG</span>
+            <h2 class="section-title">日本発祥・厳選62選 完全図鑑</h2>
+            <p class="section-lead">
+              7つの分野・時代・キーワードで瞬時に絞り込み可能。各カードをクリックすると、誕生のストーリー・世界への広がり・裏話まで詳しく閲覧できます。
+            </p>
+          </div>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="control-row-top">
+            <input
+              type="search"
+              class="search-input"
+              id="catalog-search"
+              placeholder="キーワード検索（例: QRコード, ローソク足, 大阪, ノーベル賞, カニカマ, 絵文字）..."
+              aria-label="図鑑を検索"
+            />
+            <select class="select-input" id="catalog-era-select" aria-label="時代で絞り込み">
+              <option value="all">すべての時代</option>
+              <option value="ancient">伝統の礎（平安〜安土桃山）</option>
+              <option value="edo">江戸の知恵と美（1603–1867）</option>
+              <option value="meiji">明治・大正（1868–1925）</option>
+              <option value="showa">昭和の黄金期（1926–1988）</option>
+              <option value="modern">平成・令和（1989〜現在）</option>
+            </select>
+            <select class="select-input" id="catalog-sort-select" aria-label="並び替え">
+              <option value="impact">世界影響度順</option>
+              <option value="surprise">意外度（★★★）順</option>
+              <option value="year-asc">年代順（古い順）</option>
+              <option value="year-desc">年代順（新しい順）</option>
+              <option value="name">五十音順</option>
+            </select>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" class="toggle-chip" id="filter-surprise-btn" aria-pressed="false">
+                意外な発祥★★★
+              </button>
+              <button type="button" class="toggle-chip" id="filter-bookmark-btn" aria-pressed="false">
+                ★ お気に入り (0)
+              </button>
+            </div>
+          </div>
+
+          <div class="chip-group" id="catalog-cat-bar" role="group" aria-label="カテゴリ絞り込み"></div>
+        </div>
+
+        <div class="catalog-meta-bar">
+          <span id="catalog-count-note">---</span>
+          <span class="mono" style="font-size:0.75rem;">カード選択で誕生秘話・豆知識・関連項目を表示 ／ ☆でお気に入り保存</span>
+        </div>
+
+        <div class="origin-grid" id="origin-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SPONSOR BANNER 1: HisatorNotebook PR Ad
+         ==================================================================== -->
+    <aside class="sponsor-section" aria-label="スポンサー広告：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-card">
+          <div class="sponsor-logo-col">
+            <img
+              class="sponsor-logo"
+              src="./assets/hisator-logo.png"
+              width="72"
+              height="72"
+              alt="HisatorNotebook アプリアイコン"
+              decoding="async"
+            />
+            <span class="sponsor-pr-badge">PR · 広告</span>
+          </div>
+          <div>
+            <p class="sponsor-eyebrow">ALL-IN-ONE AI WORKSPACE · Windows / Android</p>
+            <h2 class="sponsor-title">調べた歴史・発明年表・豆知識・資料PDFを、あなただけの「知のマップ」に整理しよう。</h2>
+            <p class="sponsor-desc">
+              <strong>HisatorNotebook</strong> は、階層マインドマップ・自由ノート・PDF直接書き込み・Office/Markdown編集・広告なしの集中動画学習を1つに統合したオールインワン・ワークスペースです。
+              さらに <strong>ChatGPT / Gemini / Claude ＆ 3大AI CLI統合ランチャー</strong>、2×2の4画面分割、317資格試験対策まで備え、リサーチから学習・創作まで思考のスピードで進みます。
+            </p>
+            <ul class="sponsor-features">
+              <li>直感マインドマップ ＆ 2×2の4画面分割</li>
+              <li>PDF直接書き込み ＆ Office/Markdown編集</li>
+              <li>広告なし動画学習 ＆ ギャラリー本棚管理</li>
+              <li>3大AI連携 ＆ 317資格試験対策パネル</li>
+            </ul>
+          </div>
+          <div class="sponsor-cta">
+            <a
+              class="btn btn-primary"
+              id="ad-mid-cta"
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              HisatorNotebook 公式サイトへ ↗
+            </a>
+            <span class="sponsor-platform-note">Windows 10/11 · Android 8.0+ · 30言語対応</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         SECTION 02: ERA PANORAMA & INTERACTIVE TIMELINE
+         ==================================================================== -->
+    <section class="page-section is-tinted" id="timeline">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-num">SECTION 02 · HISTORICAL TIMELINE</span>
+            <h2 class="section-title">1,000年の系譜 — 時代別インタラクティブ年表</h2>
+            <p class="section-lead">
+              手漉き和紙や金継ぎといった伝統の美意識が、江戸の金融・町人文化を経て、昭和・平成・令和の世界標準テクノロジーへと連なる軌跡を辿ります。
+            </p>
+          </div>
+          <button type="button" class="toggle-chip" id="timeline-show-all-btn">全時代まとめて表示</button>
+        </div>
+
+        <div class="era-panorama-wrap">
+          <img
+            src="./assets/era-panorama.jpg"
+            width="1376"
+            height="768"
+            loading="lazy"
+            alt="盆栽・折り紙・浮世絵の波から近代レンガ建築・新幹線・精密歯車、そして現代マイクロチップへと続く日本の創造史パノラマイラスト"
+          />
+        </div>
+
+        <div class="era-summary-grid" id="era-tabs" role="tablist" aria-label="時代を選択"></div>
+
+        <p
+          id="era-active-desc"
+          style="font-size:0.9rem; color:var(--ink-secondary); margin-bottom:18px; padding-left:4px;"
+        ></p>
+
+        <div class="timeline-list" id="timeline-list"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 03: 47-PREFECTURE INTERACTIVE TILE MAP
+         ==================================================================== -->
+    <section class="page-section" id="prefectures">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-num">SECTION 03 · GEOGRAPHIC ATLAS</span>
+            <h2 class="section-title">47都道府県「発祥の地」インタラクティブ地図</h2>
+            <p class="section-lead">
+              東京・大阪・京都だけでなく、愛知のQRコード、岡山の点字ブロック、石川のカニカマ、山形のローソク足、徳島の青色LED、沖縄の空手道まで、日本列島各地から世界標準が生まれています。
+            </p>
+          </div>
+        </div>
+
+        <div class="chip-group" id="map-region-bar" style="margin-bottom:18px;">
+          <button type="button" class="chip-btn" data-region-btn="北海道・東北">北海道・東北</button>
+          <button type="button" class="chip-btn" data-region-btn="関東">関東</button>
+          <button type="button" class="chip-btn" data-region-btn="中部">中部</button>
+          <button type="button" class="chip-btn" data-region-btn="近畿">近畿</button>
+          <button type="button" class="chip-btn" data-region-btn="中国・四国">中国・四国</button>
+          <button type="button" class="chip-btn" data-region-btn="九州・沖縄">九州・沖縄</button>
+        </div>
+
+        <div class="map-layout">
+          <div class="map-panel">
+            <div class="map-toolbar">
+              <span style="font-size:0.84rem; font-weight:700;">都道府県タイルをクリックして探索</span>
+              <div class="map-legend" aria-label="収録件数の凡例">
+                <span class="legend-swatch"><span class="legend-dot" style="background:var(--bg-subtle);"></span>0</span>
+                <span class="legend-swatch"><span class="legend-dot" style="background:color-mix(in srgb, var(--accent) 22%, var(--bg-elevated));"></span>1</span>
+                <span class="legend-swatch"><span class="legend-dot" style="background:color-mix(in srgb, var(--accent) 45%, var(--bg-elevated));"></span>2</span>
+                <span class="legend-swatch"><span class="legend-dot" style="background:var(--accent);"></span>3+</span>
+              </div>
+            </div>
+            <div class="jp-tile-map" id="jp-tile-map" role="group" aria-label="日本47都道府県マップ"></div>
+          </div>
+
+          <div class="map-detail-panel" aria-live="polite">
+            <div class="map-detail-head">
+              <h3 class="map-detail-title" id="map-detail-title">大阪府発祥のもの</h3>
+              <span class="mono" style="font-size:0.8rem; color:var(--accent); font-weight:700;" id="map-detail-sub">---</span>
+            </div>
+            <div class="map-origin-list" id="map-origin-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 04: FACT-CHECK (MYTH BUSTER)
+         ==================================================================== -->
+    <section class="page-section is-tinted" id="factcheck">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-num">SECTION 04 · ORIGIN FACT-CHECK</span>
+            <h2 class="section-title">意外？ それとも誤解？ 日本発祥ファクトチェック10選</h2>
+            <p class="section-lead">
+              「海外発祥と思いきや実は日本生まれ！」なものから、「日本発祥と誤解されやすい海外発明」「海外由来から日本で独自完成したもの」まで、一次史実に基づいてスッキリ検証します。
+            </p>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" id="factcheck-toggle-all">すべて判定を見る</button>
+        </div>
+
+        <div class="factcheck-grid" id="factcheck-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 05: MASTER QUIZ
+         ==================================================================== -->
+    <section class="page-section" id="quiz">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-num">SECTION 05 · KNOWLEDGE QUIZ</span>
+            <h2 class="section-title">日本発祥マスター検定クイズ（全16問）</h2>
+            <p class="section-lead">
+              図鑑やファクトチェックで得た知識を4択クイズで腕試し！全問解説付きで、クリアすると段位認定スタンプが授与されます。
+            </p>
+          </div>
+        </div>
+
+        <div class="quiz-card">
+          <div class="quiz-topbar">
+            <div class="chip-group">
+              <button type="button" class="chip-btn is-active" data-quiz-cat="all">全分野 (16問)</button>
+              <button type="button" class="chip-btn" data-quiz-cat="tech">テクノロジー (4問)</button>
+              <button type="button" class="chip-btn" data-quiz-cat="daily">食・日用品 (5問)</button>
+              <button type="button" class="chip-btn" data-quiz-cat="culture">文化・歴史 (3問)</button>
+              <button type="button" class="chip-btn" data-quiz-cat="surprise">意外な発祥 (4問)</button>
+            </div>
+            <div class="quiz-stats">
+              <span id="quiz-counter">問題 1 / 16</span>
+              <span style="color:var(--accent);" id="quiz-score">正解 0 問</span>
+            </div>
+          </div>
+
+          <div class="quiz-progress-track">
+            <div class="quiz-progress-fill" id="quiz-progress-fill" style="width:0%;"></div>
+          </div>
+
+          <div id="quiz-body"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SPONSOR BANNER 2: Compact Pre-Footer HisatorNotebook PR Strip
+         ==================================================================== -->
+    <aside class="sponsor-section" aria-label="スポンサー案内：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-compact">
+          <div class="sponsor-compact-left">
+            <img
+              class="sponsor-compact-logo"
+              src="./assets/hisator-logo.png"
+              width="52"
+              height="52"
+              alt="HisatorNotebook"
+              decoding="async"
+            />
+            <div class="sponsor-compact-text">
+              <div style="display:flex; align-items:center; gap:8px; margin-bottom:3px;">
+                <span class="sponsor-pr-badge">PR · 広告</span>
+                <span style="font-size:0.75rem; color:var(--ink-muted);">Windows / Android 対応 · 30言語</span>
+              </div>
+              <h3>マップもノートもPDFも動画も1つに — HisatorNotebook</h3>
+              <p>直感マインドマップ・4画面分割・3大AI連携・広告なし動画学習・317資格試験対策まで。無料で始められます。</p>
+            </div>
+          </div>
+          <a
+            class="btn btn-primary btn-sm"
+            id="ad-bottom-cta"
+            href="https://hisator-notebook.com/"
+            target="_blank"
+            rel="sponsored noopener noreferrer"
+          >
+            hisator-notebook.com を見る ↗
+          </a>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ======================================================================
+       SITE FOOTER WITH REAL-TIME VISITOR COUNTER
+       ====================================================================== -->
+  <footer class="site-footer" id="visitor-counter">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a class="brand" href="#top">
+            <img class="brand-mark" src="./favicon.svg" width="32" height="32" alt="" />
+            <span class="brand-text">
+              <span class="brand-title">日本発祥大百科</span>
+              <span class="brand-sub">Japan Origins Atlas</span>
+            </span>
+          </a>
+          <p>
+            世界を変えた日本発祥のテクノロジー・デジタル文化・食・日用品・伝統芸術・スポーツ・社会仕組みを厳選62選で整理したオープンWebアーカイブです。
+            発祥年・人物・地域には諸説ある項目も含まれるため、代表的な史実・通説をもとに解説しています。
+          </p>
+        </div>
+
+        <div class="visitor-counter-card" aria-label="来客数カウンター">
+          <div class="vc-header">
+            <h2 class="vc-title">来客数カウンター (Visitor Counter)</h2>
+            <span class="vc-status">
+              <span class="vc-dot" id="vc-status-dot" aria-hidden="true"></span>
+              <span id="vc-status-note">集計中...</span>
+            </span>
+          </div>
+          <div class="vc-stats-grid">
+            <div class="vc-stat">
+              <span class="vc-stat-label">累計来客数</span>
+              <span class="vc-stat-value" id="footer-visitor-count">---</span>
+              <span class="vc-stat-sub">Total Visitors</span>
+            </div>
+            <div class="vc-stat">
+              <span class="vc-stat-label">本日の来客数</span>
+              <span class="vc-stat-value" id="footer-today-count">---</span>
+              <span class="vc-stat-sub" id="vc-today-date">JST</span>
+            </div>
+            <div class="vc-stat">
+              <span class="vc-stat-label">あなたの訪問</span>
+              <span class="vc-stat-value" id="personal-visit-count">1</span>
+              <span class="vc-stat-sub">This Browser</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Japan Origins Atlas · Published on GitHub Pages</span>
+        <div class="footer-links">
+          <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">
+            <span>HisatorNotebook</span>
+            <span class="sponsor-pr-badge" style="font-size:0.62rem; padding:1px 5px;">PR</span>
+          </a>
+          <a href="https://github.com/PG-Darksan/japan-origins" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="#top">ページ先頭へ ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       ORIGIN DETAIL MODAL
+       ====================================================================== -->
+  <div class="modal-backdrop" id="detail-backdrop" hidden>
+    <div class="detail-modal" role="dialog" aria-modal="true" aria-label="日本発祥の詳細解説">
+      <div id="detail-modal-content"></div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       GLOBAL SEARCH MODAL (Cmd+K / Ctrl+K)
+       ====================================================================== -->
+  <div class="modal-backdrop" id="search-backdrop" hidden>
+    <div class="search-modal" role="dialog" aria-modal="true" aria-label="サイト内検索">
+      <div class="search-modal-head">
+        <input
+          type="search"
+          class="search-modal-input"
+          id="global-search-input"
+          placeholder="項目名・発明者・都道府県で検索（例: QRコード, 岡山, ローソク足, 絵文字）..."
+        />
+        <button type="button" class="btn btn-secondary btn-xs" id="search-close-btn">ESC</button>
+      </div>
+      <div class="search-results" id="global-search-results"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./data.js"></script>
+  <script src="./counter.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
