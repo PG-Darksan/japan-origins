@@ -2,7 +2,7 @@
 
 世界を変えた「日本発祥」の発明・テクノロジー・食文化・日用品・伝統芸術・スポーツ・社会仕組みを厳選62選で体系的にまとめたインタラクティブWebアーカイブです。
 
-- **公開URL（GitHub Pages）**: https://pg-darksan.github.io/japan-origins/
+- **公開URL（GitHub Pages）**: https://japan-origins.hisator-notebook.com/
 
 ## 主な収録コンテンツ・機能
 
